@@ -1,0 +1,20 @@
+# Local credentials and environment files
+.env
+.env.*
+*.pem
+*.key
+
+# Unreviewed evidence and local working files
+raw-evidence/
+screenshots/raw/
+private/
+results*.jsonl
+
+# Local logs, temporary files, and editor artifacts
+*.log
+*.tmp
+*.bak
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
