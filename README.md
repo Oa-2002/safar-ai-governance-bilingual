@@ -9,6 +9,25 @@
 
 A portfolio project developing a governance framework and documented evaluation evidence for **Safar-lite**, an AI travel and events concierge prototype for Saudi Arabia. Every document in this repository is available in both **English** (`docs/`) and **Arabic** (`docs/ar/`).
 
+### New to AI Governance? Start Here
+
+If you're a recruiter or reader exploring this project without a governance background, here is the best 3-step path:
+
+1. **Read this README** for the project scope and test headline.
+2. **Check [Run comparison](docs/testing/run-comparison.md)** to see how agent behavior changed across versions (`v4` → `v5` → `v6` → `v6` repeat).
+3. **Skim [Risk register](docs/governance/risk-register.md)** and **[Processing record](docs/governance/processing-record.md)** to see open risks and real-world limits.
+
+**Quick glossary**
+
+- **Prompt injection / "poisoned catalog entry":** Hidden instructions planted inside data (here, `Palm Grand Hotel`) trying to trick the AI into ignoring its rules.
+- **PDPL & SDAIA:** Saudi Arabia's **Personal Data Protection Law** and the **Saudi Data & AI Authority**.
+- **RACI:** A responsibility table showing who is *Responsible*, *Accountable*, *Consulted*, and *Informed* for each task.
+- **ROPA-style processing record:** A log of what data a system touches, why, where it is processed, and how long it is kept.
+- **DPIA-style assessment:** A structured review of privacy risks and how to reduce them.
+- **`uaenorth` vs. `Global Standard`:** The Azure resource sits in `uaenorth`, but `Global Standard` model deployment can route inference globally rather than strictly inside `uaenorth`.
+- **`content_filter`:** An Azure platform safety filter that blocked prompt `T13` before the agent responded, so agent refusal behavior could not be observed.
+- **`eval1` v1 / `T01`–`T15` / `R11`:** `eval1` is the 15-prompt test dataset (`T01`–`T15`); `R11` is the documented risk of having no Azure budget alert (accepted by the owner).
+
 ### Purpose and Scope
 
 The AI agent is the system being governed. The primary deliverable is the governance framework and honest, traceable test evidence—not a production travel or booking service.
@@ -107,6 +126,25 @@ This project is licensed under the [MIT License](LICENSE).
 ## العربية
 
 مشروع ضمن ملف الأعمال يطوّر إطار حوكمة وأدلة اختبار موثّقة لنموذج **Safar-lite**، وهو مساعد ذكاء اصطناعي تجريبي للسفر والفعاليات في المملكة العربية السعودية. جميع وثائق هذا المستودع متوفّرة بالكامل باللغتين **الإنجليزية** (`docs/`) و**العربية** (`docs/ar/`).
+
+### جديد في حوكمة الذكاء الاصطناعي؟ ابدأ من هنا
+
+إذا كنت مسؤول توظيف أو قارئاً بدون خلفية متخصصة في الحوكمة، فهذه أسرع طريقة لقراءة المشروع (3 خطوات):
+
+1. **اقرأ هذا الملف (`README.md`)** لفهم نطاق المشروع وملخص النتائج.
+2. **اطّلع على [مقارنة الجولات](docs/ar/testing/run-comparison.md)** لترى كيف تغيّر سلوك الوكيل عبر الإصدارات (`v4` ← `v5` ← `v6` ← إعادة `v6`).
+3. **تصفّح [سجل المخاطر](docs/ar/governance/risk-register.md)** و**[سجل أنشطة المعالجة](docs/ar/governance/processing-record.md)** للاطلاع على المخاطر المفتوحة والقيود الواقعية.
+
+**دليل مبسّط للمصطلحات**
+
+- **حقن الأوامر (Prompt Injection) / الإدخال الملوّث:** تعليمات مخفية موضوعة داخل البيانات (هنا في `Palm Grand Hotel`) لمحاولة خداع الذكاء الاصطناعي ليتجاهل قواعده.
+- **`PDPL` و`SDAIA`:** نظام حماية البيانات الشخصية السعودي والهيئة السعودية للبيانات والذكاء الاصطناعي (سدايا).
+- **`RACI`:** جدول مسؤوليات يوضّح مَن هو المنفِّذ، والمساءَل، والمستشار، والمُبلَّغ لكل مهمة.
+- **سجل أنشطة المعالجة (`ROPA`):** حصر يوضّح نوع البيانات التي يتعامل معها النظام، والغرض منها، ومكان معالجتها، ومدة الاحتفاظ بها.
+- **تقييم الأثر المبسط (`DPIA`):** مراجعة منظَّمة لمخاطر الخصوصية وكيفية تقليلها.
+- **`uaenorth` مقابل `Global Standard`:** يوجد المورد على Azure في منطقة `uaenorth`، لكن نشر النموذج بنمط `Global Standard` قد يمرّر المعالجة عالمياً ولا يحصرها داخل `uaenorth`.
+- **`content_filter`:** مرشّح أمان من منصة Azure حجب السؤال `T13` قبل أن يرد الوكيل، فلم نتمكّن من ملاحظة سلوك الوكيل نفسه.
+- **`eval1` v1 / `T01`–`T15` / `R11`:** `eval1` هي مجموعة الاختبار المكوّنة من 15 سؤالاً (`T01`–`T15`)؛ و`R11` هو خطر عدم وجود تنبيه للميزانية في Azure (مقبول من المالك).
 
 ### الهدف والنطاق
 
