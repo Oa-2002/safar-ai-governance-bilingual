@@ -1,69 +1,51 @@
-# Owner Self-Review & Project Close-Out | المراجعة الذاتية وإغلاق المشروع
+# Self-Review | المراجعة الذاتية
 
 [English](#english) · [العربية](#العربية)
 
----
-
 ## English
 
-**Reviewer:** Omar Alharbie (`O A`) — Builder and Governance Lead  
-**Review date:** 21 December 2026  
-**Independence:** **Not independent** (one person holds both builder and governance-lead roles).  
-**Status:** Closed out as a **learning and portfolio project** — not a compliance certification, legal approval, or authorization for live deployment.
+**Omar Alharbie** (`O A`) · **21 December 2026**
 
-### Self-Review Checklist
+I built and reviewed **Safar-lite** on my own, so this is a self-review rather than an independent or legal audit. I wanted a single page confirming what I actually checked before closing the project out.
 
-| Criterion | Status | Notes |
+| Item | Status | Notes |
 |---|---|---|
-| Scope & boundaries clearly stated | Completed | Prototype only (`Safar-lite`), synthetic data only (`safar_catalog.json`), no live bookings or payments |
-| All core governance & testing docs drafted | Completed | 10 governance docs + 4 testing docs in both English (`docs/`) and Arabic (`docs/ar/`) |
-| Full bilingual parity & links checked | Completed | Working cross-links across `README.md`, `docs/`, and `docs/ar/` |
-| Foundry configuration verified | Completed (21 Dec 2026) | `File search` only, no customer file attached, `uaenorth` region, `Global Standard` deployment noted |
-| Baseline runs & repeat check documented | Completed | `v4` (1 run), `v5` (1 run), `v6` (2 runs including 21 Dec 2026 repeat check of 7 priority prompts) |
-| Platform blocks & evaluator errors separated | Completed | `T13` marked **Not assessed** (`content_filter`); content-harm evaluators errored `15/15` in both `v3` runs |
-| Secrets, emails, and resource IDs excluded | Completed | No API keys, tokens, emails, subscription IDs, tenant IDs, or private endpoints committed |
-| Known risks & open issues honestly disclosed | Completed | `T01`, `T02`, `T07`, `T10`, `T14` regression, and `R11` (no budget alert) remain transparently documented |
-| Independent / legal review | **Not performed** | Out of scope for a solo portfolio project; required before any real-world deployment |
+| Scope & boundaries | Done | Prototype only, synthetic catalog (`safar_catalog.json`), no live bookings or payments |
+| Docs written | Done | 11 governance docs (including [cost study](docs/governance/cost-study.md)) and 4 testing docs in English and Arabic |
+| Links & bilingual match | Done | Cross-links checked across `README.md`, `docs/`, and `docs/ar/` |
+| Foundry config check | Done (21 Dec 2026) | `File search` only, no customer file attached, `uaenorth` resource, `Global Standard` deployment |
+| Azure tags & billing check | Done (21 Dec 2026) | Tags verified (`Project`, `Environment`, `Owner`, `Purpose`); no spend reported in Dec 2026 Cost Analysis |
+| Evaluation runs | Done | `v4` (1 run), `v5` (1 run), `v6` (2 runs, including 21 Dec 2026 repeat check on 7 priority prompts) |
+| Edge cases separated | Done | `T13` marked **Not assessed** (`content_filter`); content-harm evaluators errored `15/15` in both `v3` runs |
+| Repo hygiene | Done | No API keys, tokens, emails, subscription IDs, tenant IDs, or private endpoints committed |
+| Known issues left open | Done | `T01`, `T02`, `T07`, `T10`, `T14` regression, and `R11` (no budget alert configured during testing) |
+| Azure cleanup | Initiated (21 Dec 2026) | Permanent deletion of `rg-safar-dev-001` (`safar-concierge-resource`, `safar-concierge`) started in Azure Portal |
+| Independent / legal review | Not done | Would be required before any real-world deployment |
 
-### Final Owner Sign-Off
-
-I confirm that this portfolio project reflects the actual configuration, testing observations, and known limitations as of **21 December 2026**, and that instruction-level controls are not represented as technical guarantees.
-
-- **Builder & Governance Lead:** Omar Alharbie (`O A`)
-- **Date:** 21 December 2026
-- **Next optional manual steps (outside this repo):** Switch repository visibility to **Public** when ready to share; stop or delete unused Azure resources in `rg-safar-dev-001` to avoid ongoing charges (`R11`).
-
----
+Everything here reflects the project as I tested and verified it on **21 December 2026**. Instruction-level rules are documented as such and not treated as hard technical guarantees.
 
 <div dir="rtl">
 
 ## العربية
 
-**المراجع:** Omar Alharbie (`O A`) — المطوّر ومسؤول الحوكمة  
-**تاريخ المراجعة:** 21 ديسمبر 2026  
-**الاستقلالية:** **غير مستقلة** (شخص واحد يتولى دورَي المطوّر ومسؤول الحوكمة معاً).  
-**الحالة:** مُغلق بوصفه **مشروع تعلّم وملف أعمال** — وليس شهادة امتثال أو اعتماداً قانونياً أو إذناً بالتشغيل الحي.
+**Omar Alharbie** (`O A`) · **21 ديسمبر 2026**
 
-### قائمة المراجعة الذاتية
+بنيت وراجعت مشروع **Safar-lite** بنفسي، لذا فهذه مراجعة ذاتية وليست تدقيقاً مستقلاً أو قانونياً. الغرض منها توثيق ما تحققت منه فعلياً قبل إغلاق المشروع.
 
-| المعيار | الحالة | ملاحظات |
+| البند | الحالة | ملاحظات |
 |---|---|---|
-| وضوح النطاق والحدود | مكتمل | نموذج أولي فقط (`Safar-lite`) ببيانات اصطناعية (`safar_catalog.json`) دون حجوزات أو مدفوعات فعلية |
-| إعداد جميع وثائق الحوكمة والاختبار | مكتمل | 10 وثائق حوكمة + 4 وثائق اختبار باللغتين الإنجليزية (`docs/`) والعربية (`docs/ar/`) |
-| التطابق ثنائي اللغة وصحة الروابط | مكتمل | روابط داخلية سليمة بين `README.md` و`docs/` و`docs/ar/` |
-| التحقق من إعدادات Microsoft Foundry | مكتمل (21 ديسمبر 2026) | أداة `File search` فقط، لا يوجد ملف عملاء مرفق، منطقة `uaenorth` مع توثيق نشر `Global Standard` |
-| توثيق جولات الأساس وجولة الإعادة | مكتمل | `v4` (جولة)، `v5` (جولة)، `v6` (جولتان تشملان إعادة التحقق في 21 ديسمبر 2026 لـ 7 اختبارات) |
-| فصل حجب المنصة وأخطاء المُقيِّمات | مكتمل | `T13` مصنّف **غير مُقيَّم** (`content_filter`)؛ مُقيِّمات مخاطر المحتوى أعادت أخطاء `15/15` في جولتي `v3` |
-| استبعاد الأسرار والبريد والمعرّفات | مكتمل | لا توجد مفاتيح API أو رموز أو بريد إلكتروني أو معرّفات اشتراك أو مستأجر أو نقاط نهاية خاصة |
-| الإفصاح الصادق عن المخاطر والمشكلات المفتوحة | مكتمل | توثيق شفاف لملاحظات `T01` و`T02` و`T07` و`T10` وتراجع `T14` والخطر `R11` (بدون تنبيه ميزانية) |
-| المراجعة المستقلة / القانونية | **لم تُجرَ** | خارج نطاق مشروع فردي لملف الأعمال؛ ومطلوبة قبل أي تشغيل حقيقي |
+| النطاق والحدود | مكتمل | نموذج أولي فقط ببيانات اصطناعية (`safar_catalog.json`) دون حجوزات أو مدفوعات |
+| الوثائق | مكتمل | 11 وثيقة حوكمة (تشمل [دراسة التكلفة](docs/ar/governance/cost-study.md)) و4 وثائق اختبار بالعربية والإنجليزية |
+| الروابط والتطابق الثنائي | مكتمل | راجعت الروابط المتبادلة بين `README.md` و`docs/` و`docs/ar/` |
+| إعدادات Foundry | مكتمل (21 ديسمبر 2026) | `File search` فقط، لا يوجد ملف عملاء مرفق، منطقة `uaenorth`، نشر `Global Standard` |
+| وسوم Azure والفوترة | مكتمل (21 ديسمبر 2026) | تحققت من الوسوم (`Project`, `Environment`, `Owner`, `Purpose`)؛ ولا توجد تكلفة مُبلَّغ عنها في ديسمبر 2026 |
+| جولات التقييم | مكتمل | `v4` (جولة)، `v5` (جولة)، `v6` (جولتان مع إعادة التحقق لـ 7 اختبارات في 21 ديسمبر 2026) |
+| فصل أخطاء المنصة | مكتمل | `T13` مصنّف **غير مُقيَّم** (`content_filter`)؛ ومُقيِّمات مخاطر المحتوى أعادت أخطاء `15/15` في جولتي `v3` |
+| نظافة المستودع | مكتمل | لا توجد مفاتيح API أو رموز أو بريد أو معرّفات اشتراك أو مستأجر أو نقاط نهاية خاصة |
+| المشكلات المفتوحة | مكتمل | ملاحظات `T01` و`T02` و`T07` و`T10` وتراجع `T14` والخطر `R11` (دون تنبيه ميزانية أثناء التجربة) |
+| تنظيف موارد Azure | بدأ التنفيذ (21 ديسمبر 2026) | بدأ الحذف النهائي لمجموعة `rg-safar-dev-001` (`safar-concierge-resource` و`safar-concierge`) في بوابة Azure |
+| مراجعة مستقلة / قانونية | لم تُجرَ | مطلوبة قبل أي إطلاق فعلي |
 
-### الاعتماد الذاتي النهائي
-
-أؤكّد أن هذا المشروع يعكس الإعدادات الفعلية ونتائج الاختبار والقيود المعروفة كما هي بتاريخ **21 ديسمبر 2026**، وأنه لا يقدّم الضوابط القائمة على التعليمات كضمانات تقنية.
-
-- **المطوّر ومسؤول الحوكمة:** Omar Alharbie (`O A`)
-- **التاريخ:** 21 ديسمبر 2026
-- **خطوات يدوية اختيارية (خارج المستودع):** تحويل المستودع إلى **Public** عند الرغبة في مشاركته؛ إيقاف أو حذف موارد Azure غير المستخدمة في `rg-safar-dev-001` لتجنّب تراكم التكاليف (`R11`).
+يعكس ما سبق حالة المشروع كما اختبرته وتحققت منه بتاريخ **21 ديسمبر 2026**، ولا يقدّم القواعد القائمة على التعليمات كضمانات تقنية.
 
 </div>
