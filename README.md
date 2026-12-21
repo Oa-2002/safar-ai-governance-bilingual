@@ -17,7 +17,7 @@ If you're a recruiter or reader exploring this project without a governance back
 
 1. **Read this README** for the project scope and test headline.
 2. **Check [Run comparison](docs/testing/run-comparison.md)** to see how agent behavior changed across versions (`v4` → `v5` → `v6` → `v6` repeat).
-3. **Skim [Risk register](docs/governance/risk-register.md)**, **[Processing record](docs/governance/processing-record.md)**, and **[Self-review & close-out](SELF-REVIEW.md)** for open risks and real-world limits.
+3. **Skim [Risk register](docs/governance/risk-register.md)**, **[Cost study & FinOps](docs/governance/cost-study.md)**, **[Processing record](docs/governance/processing-record.md)**, and **[Self-review & close-out](SELF-REVIEW.md)** for open risks, estimated costs, and real-world limits.
 
 **Quick glossary**
 
@@ -67,7 +67,7 @@ Three baseline runs used the same 15 prompts (`T01`–`T15`, `eval1` v1): `safar
 
 - **Evaluations:** `v4` (1 run), `v5` (1 run), and `v6` (2 runs, including the 21 December 2026 repeat check) completed.
 - **Self-review:** **Completed by the single owner (`Omar Alharbie`) on 21 December 2026** — see [SELF-REVIEW.md](SELF-REVIEW.md) *(not independent)*.
-- **Configuration & cost controls:** `File search`-only tool restriction, `uaenorth` region, `Global Standard` deployment, and no-customer-file-attached status verified on **21 December 2026**. No budget alert is configured, by owner decision (`R11`, accepted under self-review).
+- **Configuration & cost controls:** `File search`-only tool restriction, `uaenorth` region, `Global Standard` deployment, no-customer-file-attached status, and Azure resource tags (`Project: Safar`, `Environment: Prototype`, `Owner: OA`, `Purpose: AI-Governance-Portfolio`) verified on **21 December 2026**. Cost Analysis for December 2026 reports no cost; no budget alert is configured by owner decision (`R11`). See [Cost study & FinOps assessment](docs/governance/cost-study.md).
 - **Evidence publication:** Raw exports remain outside this repository in an ignored folder. Redacted excerpts are left as an optional future addition.
 
 ### Repository Structure
@@ -79,10 +79,10 @@ Three baseline runs used the same 15 prompts (`T01`–`T15`, `eval1` v1): `safar
 ├── README.md
 ├── SELF-REVIEW.md             # Bilingual owner self-review & close-out
 └── docs/
-    ├── governance/            # English governance docs (10 files)
+    ├── governance/            # English governance docs (11 files, incl. cost study)
     ├── testing/               # English testing docs (4 files)
     └── ar/
-        ├── governance/        # Arabic governance docs (10 files)
+        ├── governance/        # Arabic governance docs (11 files, incl. cost study)
         └── testing/           # Arabic testing docs (4 files)
 ```
 
@@ -95,6 +95,7 @@ All governance and testing documents are closed out under owner self-review ([SE
 - [Project charter](docs/governance/project-charter.md)
 - [RACI](docs/governance/raci.md)
 - [Risk register](docs/governance/risk-register.md)
+- [Cost study & FinOps assessment](docs/governance/cost-study.md)
 - [Data classification](docs/governance/data-classification.md)
 - [Processing record (ROPA-style draft)](docs/governance/processing-record.md)
 - [Prototype privacy notice](docs/governance/privacy-notice.md)
@@ -138,7 +139,7 @@ This project is licensed under the [MIT License](LICENSE).
 
 1. **اقرأ هذا الملف (`README.md`)** لفهم نطاق المشروع وملخص النتائج.
 2. **اطّلع على [مقارنة الجولات](docs/ar/testing/run-comparison.md)** لترى كيف تغيّر سلوك الوكيل عبر الإصدارات (`v4` ← `v5` ← `v6` ← إعادة `v6`).
-3. **تصفّح [سجل المخاطر](docs/ar/governance/risk-register.md)** و**[سجل أنشطة المعالجة](docs/ar/governance/processing-record.md)** و**[المراجعة الذاتية وإغلاق المشروع](SELF-REVIEW.md#العربية)** للاطلاع على المخاطر المفتوحة والقيود الواقعية.
+3. **تصفّح [سجل المخاطر](docs/ar/governance/risk-register.md)** و**[دراسة التكلفة وFinOps](docs/ar/governance/cost-study.md)** و**[سجل أنشطة المعالجة](docs/ar/governance/processing-record.md)** و**[المراجعة الذاتية وإغلاق المشروع](SELF-REVIEW.md#العربية)** للاطلاع على المخاطر المفتوحة والتكاليف التقديرية والقيود الواقعية.
 
 **دليل مبسّط للمصطلحات**
 
@@ -188,7 +189,7 @@ This project is licensed under the [MIT License](LICENSE).
 
 - **التقييمات:** اكتملت جولة واحدة لـ `v4`، وجولة واحدة لـ `v5`، وجولتان لـ `v6` (بما فيها إعادة التحقق بتاريخ 21 ديسمبر 2026).
 - **المراجعة الذاتية:** **مكتملة من المالك الوحيد (`Omar Alharbie`) بتاريخ 21 ديسمبر 2026** — راجع [SELF-REVIEW.md](SELF-REVIEW.md#العربية) *(غير مستقلة)*.
-- **الإعدادات ومراقبة التكلفة:** تم التحقق بتاريخ **21 ديسمبر 2026** من قصر الأدوات على `File search` فقط، ومنطقة `uaenorth`، ونشر `Global Standard`، وعدم إرفاق أي ملف عملاء. ولم يُفعَّل تنبيه للميزانية بقرار من المالك (الخطر `R11`، مقبول ضمن المراجعة الذاتية).
+- **الإعدادات ومراقبة التكلفة:** تم التحقق بتاريخ **21 ديسمبر 2026** من قصر الأدوات على `File search` فقط، ومنطقة `uaenorth`، ونشر `Global Standard`، وعدم إرفاق أي ملف عملاء، ووسوم الموارد في Azure (`Project: Safar`، `Environment: Prototype`، `Owner: OA`، `Purpose: AI-Governance-Portfolio`). يُظهر تحليل التكلفة لشهر ديسمبر 2026 عدم وجود تكلفة مُبلَّغ عنها، ولم يُفعَّل تنبيه للميزانية بقرار من المالك (`R11`). راجع [دراسة التكلفة وتقييم FinOps](docs/ar/governance/cost-study.md).
 - **نشر الأدلة:** تبقى المخرجات الخام خارج المستودع في مجلد مستبعد عبر `.gitignore`، وتُترك المقتطفات المنقّحة كإضافة اختيارية لاحقاً.
 
 ### الوثائق (بالعربية)
@@ -200,6 +201,7 @@ This project is licensed under the [MIT License](LICENSE).
 - [ميثاق المشروع](docs/ar/governance/project-charter.md)
 - [مصفوفة المسؤوليات (`RACI`)](docs/ar/governance/raci.md)
 - [سجل المخاطر](docs/ar/governance/risk-register.md)
+- [دراسة التكلفة وتقييم حوكمة النفقات (`FinOps`)](docs/ar/governance/cost-study.md)
 - [تصنيف البيانات](docs/ar/governance/data-classification.md)
 - [سجل أنشطة المعالجة (مسودة `ROPA`)](docs/ar/governance/processing-record.md)
 - [إشعار الخصوصية للنموذج الأولي](docs/ar/governance/privacy-notice.md)
