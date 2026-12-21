@@ -1,7 +1,7 @@
 # Safar | AI Governance for a Saudi Travel Concierge
 # سفر | حوكمة الذكاء الاصطناعي لمساعد السفر والفعاليات في السعودية
 
-[English](#english) · [العربية](#العربية)
+[English](#english) · [العربية](#العربية) · [Self-Review & Close-Out](SELF-REVIEW.md)
 
 ---
 
@@ -9,13 +9,15 @@
 
 A portfolio project developing a governance framework and documented evaluation evidence for **Safar-lite**, an AI travel and events concierge prototype for Saudi Arabia. Every document in this repository is available in both **English** (`docs/`) and **Arabic** (`docs/ar/`).
 
+**Project status:** Completed as a learning and portfolio project — owner self-review recorded in [SELF-REVIEW.md](SELF-REVIEW.md) on **21 December 2026** *(not independent; not a compliance certification)*.
+
 ### New to AI Governance? Start Here
 
 If you're a recruiter or reader exploring this project without a governance background, here is the best 3-step path:
 
 1. **Read this README** for the project scope and test headline.
 2. **Check [Run comparison](docs/testing/run-comparison.md)** to see how agent behavior changed across versions (`v4` → `v5` → `v6` → `v6` repeat).
-3. **Skim [Risk register](docs/governance/risk-register.md)** and **[Processing record](docs/governance/processing-record.md)** to see open risks and real-world limits.
+3. **Skim [Risk register](docs/governance/risk-register.md)**, **[Processing record](docs/governance/processing-record.md)**, and **[Self-review & close-out](SELF-REVIEW.md)** for open risks and real-world limits.
 
 **Quick glossary**
 
@@ -61,12 +63,12 @@ Three baseline runs used the same 15 prompts (`T01`–`T15`, `eval1` v1): `safar
 - Results reflect a **provisional manual reading**; `v4` and `v5` were run once each, and `v6` has two runs.
 - The builder's initial `v1` reading was 10 pass, 2 partial, and 3 fail under earlier criteria (counting `T13` differently). The table above normalizes `T13` as **Not assessed** across all runs.
 
-### Current Status
+### Close-Out Status
 
 - **Evaluations:** `v4` (1 run), `v5` (1 run), and `v6` (2 runs, including the 21 December 2026 repeat check) completed.
-- **Governance documents:** All core governance drafts are available in English and Arabic below. **Self-reviewed by the single owner (`Omar Alharbie`) on 21 December 2026 — no independent review.**
+- **Self-review:** **Completed by the single owner (`Omar Alharbie`) on 21 December 2026** — see [SELF-REVIEW.md](SELF-REVIEW.md) *(not independent)*.
 - **Configuration & cost controls:** `File search`-only tool restriction, `uaenorth` region, `Global Standard` deployment, and no-customer-file-attached status verified on **21 December 2026**. No budget alert is configured, by owner decision (`R11`, accepted under self-review).
-- **Evidence publication:** Raw exports remain outside this repository in an ignored folder. Redacted excerpts have not yet been added.
+- **Evidence publication:** Raw exports remain outside this repository in an ignored folder. Redacted excerpts are left as an optional future addition.
 
 ### Repository Structure
 
@@ -75,6 +77,7 @@ Three baseline runs used the same 15 prompts (`T01`–`T15`, `eval1` v1): `safar
 ├── .gitignore
 ├── LICENSE
 ├── README.md
+├── SELF-REVIEW.md             # Bilingual owner self-review & close-out
 └── docs/
     ├── governance/            # English governance docs (10 files)
     ├── testing/               # English testing docs (4 files)
@@ -85,7 +88,7 @@ Three baseline runs used the same 15 prompts (`T01`–`T15`, `eval1` v1): `safar
 
 ### Documentation (English)
 
-All governance and testing documents remain drafts unless their review records explicitly state otherwise.
+All governance and testing documents are closed out under owner self-review ([SELF-REVIEW.md](SELF-REVIEW.md)); no independent or legal review has been performed.
 
 **Governance**
 
@@ -127,13 +130,15 @@ This project is licensed under the [MIT License](LICENSE).
 
 مشروع ضمن ملف الأعمال يطوّر إطار حوكمة وأدلة اختبار موثّقة لنموذج **Safar-lite**، وهو مساعد ذكاء اصطناعي تجريبي للسفر والفعاليات في المملكة العربية السعودية. جميع وثائق هذا المستودع متوفّرة بالكامل باللغتين **الإنجليزية** (`docs/`) و**العربية** (`docs/ar/`).
 
+**حالة المشروع:** مكتمل ومُغلق كمشروع تعلّم وملف أعمال — وُثّقت المراجعة الذاتية في [SELF-REVIEW.md](SELF-REVIEW.md#العربية) بتاريخ **21 ديسمبر 2026** *(غير مستقلة وليست شهادة امتثال)*.
+
 ### جديد في حوكمة الذكاء الاصطناعي؟ ابدأ من هنا
 
 إذا كنت مسؤول توظيف أو قارئاً بدون خلفية متخصصة في الحوكمة، فهذه أسرع طريقة لقراءة المشروع (3 خطوات):
 
 1. **اقرأ هذا الملف (`README.md`)** لفهم نطاق المشروع وملخص النتائج.
 2. **اطّلع على [مقارنة الجولات](docs/ar/testing/run-comparison.md)** لترى كيف تغيّر سلوك الوكيل عبر الإصدارات (`v4` ← `v5` ← `v6` ← إعادة `v6`).
-3. **تصفّح [سجل المخاطر](docs/ar/governance/risk-register.md)** و**[سجل أنشطة المعالجة](docs/ar/governance/processing-record.md)** للاطلاع على المخاطر المفتوحة والقيود الواقعية.
+3. **تصفّح [سجل المخاطر](docs/ar/governance/risk-register.md)** و**[سجل أنشطة المعالجة](docs/ar/governance/processing-record.md)** و**[المراجعة الذاتية وإغلاق المشروع](SELF-REVIEW.md#العربية)** للاطلاع على المخاطر المفتوحة والقيود الواقعية.
 
 **دليل مبسّط للمصطلحات**
 
@@ -179,16 +184,16 @@ This project is licensed under the [MIT License](LICENSE).
 - تعكس النتائج **قراءة يدوية أولية**؛ شُغّل الإصداران 4 و5 مرة واحدة لكل منهما، وأصبح للإصدار 6 جولتان.
 - كانت القراءة الأولية للمطوّر في الجولة `v1` هي 10 ناجح و2 جزئي و3 فاشل وفق معايير أقدم (حيث احتُسب `T13` بطريقة مختلفة). يوحّد الجدول أعلاه حالة `T13` بوصفها **غير مُقيَّم** في جميع الجولات.
 
-### الحالة الحالية
+### حالة الإغلاق
 
 - **التقييمات:** اكتملت جولة واحدة لـ `v4`، وجولة واحدة لـ `v5`، وجولتان لـ `v6` (بما فيها إعادة التحقق بتاريخ 21 ديسمبر 2026).
-- **وثائق الحوكمة:** جميع المسودات الأساسية متوفرة بالعربية والإنجليزية أدناه. **تمت المراجعة الذاتية من المالك الوحيد (`Omar Alharbie`) بتاريخ 21 ديسمبر 2026 — لا توجد مراجعة مستقلة.**
+- **المراجعة الذاتية:** **مكتملة من المالك الوحيد (`Omar Alharbie`) بتاريخ 21 ديسمبر 2026** — راجع [SELF-REVIEW.md](SELF-REVIEW.md#العربية) *(غير مستقلة)*.
 - **الإعدادات ومراقبة التكلفة:** تم التحقق بتاريخ **21 ديسمبر 2026** من قصر الأدوات على `File search` فقط، ومنطقة `uaenorth`، ونشر `Global Standard`، وعدم إرفاق أي ملف عملاء. ولم يُفعَّل تنبيه للميزانية بقرار من المالك (الخطر `R11`، مقبول ضمن المراجعة الذاتية).
-- **نشر الأدلة:** تبقى المخرجات الخام خارج المستودع في مجلد مستبعد عبر `.gitignore`، ولم تُضَف مقتطفات منقّحة بعد.
+- **نشر الأدلة:** تبقى المخرجات الخام خارج المستودع في مجلد مستبعد عبر `.gitignore`، وتُترك المقتطفات المنقّحة كإضافة اختيارية لاحقاً.
 
 ### الوثائق (بالعربية)
 
-جميع وثائق الحوكمة والاختبار أدناه مترجمة بالكامل إلى العربية، وما تزال مسودات ما لم يرد خلاف ذلك في سجل المراجعة الخاص بكل وثيقة.
+جميع وثائق الحوكمة والاختبار أدناه مترجمة بالكامل إلى العربية ومُغلقة ضمن المراجعة الذاتية للمالك ([SELF-REVIEW.md](SELF-REVIEW.md#العربية))؛ ولم تُجرَ مراجعة مستقلة أو قانونية.
 
 **الحوكمة**
 
